@@ -8,7 +8,7 @@
 <br>
 
 <div align="left">
-  <img src="./docker-pull.gif" alt="Docker Pull Animation" width="560" />
+  <img src="./docker-pull.gif" alt="Docker Pull Animation" width="100%" />
 </div>
 
 ---
